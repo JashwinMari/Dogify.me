@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dogify Me!</title>
+    <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="intro">
+        <h1>"What <strong>Dog</strong> would I be?"</h1>
+        <span class="catch-phrase">Internet Finally Answers!</span>
+        <p class="powered-by">Powered by Dogesh</p>
+    </section>
+
+    <main class="main-content">
+        <div class="img-container">
+            <img class="img-main dog-img" src="images/dogPortrait.jpeg" alt="Doggified avatar of a man">
+            <img class="img-main human-img" src="images/manPortrait.jpeg" alt="Animated picture of a man">
+        </div>
+        <h2>Dogify.me</h2>
+        <span class="subheading">No DNA test required 🦴</span>
+        
+        <p>Transform any portrait into a unique cartoonified dog avatar using advanced AI 🐕 generation. Perfect for profile pictures, social media, and just having fun.</p>
+
+        <form>
+            <label for="file-selector">Upload Image</label>
+            <input id="file-selector" type="file" required accept="image/png, image/jpg" aria-label="Choose file" hidden required>
+            <button class="btn">Generate</button>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
